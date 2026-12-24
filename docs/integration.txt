@@ -1,0 +1,18 @@
+test_accounts (__main__.Integration.test_accounts) ... ok
+test_agent_high_value (__main__.Integration.test_agent_high_value) ... ok
+test_budget_followup (__main__.Integration.test_budget_followup) ... ok
+test_clock (__main__.Integration.test_clock) ... ok
+test_confirmation_and_isolation (__main__.Integration.test_confirmation_and_isolation) ... ok
+test_eta_and_filters (__main__.Integration.test_eta_and_filters) ... ok
+test_group (__main__.Integration.test_group) ... ok
+test_injections (__main__.Integration.test_injections) ... ok
+test_large_order (__main__.Integration.test_large_order) ... ok
+test_mcp (__main__.Integration.test_mcp) ... ok
+test_multiturn (__main__.Integration.test_multiturn) ... ok
+test_no_substitution (__main__.Integration.test_no_substitution) ... ok
+test_policy (__main__.Integration.test_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 13.214s
+
+OK
