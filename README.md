@@ -3,7 +3,7 @@
 
 Order from a simulated six-city food catalogue through a Next.js chat app or a Streamable HTTP MCP client. All orders, travel times and status changes are simulated. No payment or delivery is initiated.
 
-**Start here** · [Hinglish walkthrough](docs/Walkthrough-Hinglish.md) · [Interview practice](docs/Interview.md) · [Measured results](docs/results.json) · [Integration run](docs/integration.txt)
+**Start here**  · [Measured results](docs/results.json) · [Integration run](docs/integration.txt)
 
 ## Quick start
 
