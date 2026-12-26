@@ -1,4 +1,5 @@
 # Twiggy Genie
+**Live demo:** https://twiggy-genie-gwpd.onrender.com
 
 Order from a simulated six-city food catalogue through a Next.js chat app or a Streamable HTTP MCP client. All orders, travel times and status changes are simulated. No payment or delivery is initiated.
 
